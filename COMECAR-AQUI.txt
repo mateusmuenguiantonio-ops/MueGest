@@ -1,0 +1,45 @@
+==========================================================================
+  MUEGEST 2.0 - SISTEMA PROFISSIONAL DE GESTAO ESCOLAR
+  Guia rapido de arranque
+==========================================================================
+
+COMO INICIAR
+------------
+1. Faca duplo clique no ficheiro:   MUEGEST.bat
+2. Aguarde. Na primeira vez, a instalacao demora 1 a 3 minutos.
+3. O navegador abre automaticamente em:   http://127.0.0.1:8765/
+4. Entre com:      Utilizador: admin      Senha: admin123
+
+Para encerrar, feche a janela negra de comandos.
+
+
+REQUISITO UNICO
+---------------
+E necessario ter o Python 3.10 ou superior instalado.
+Se ainda nao tiver:   https://www.python.org/downloads/
+IMPORTANTE: durante a instalacao do Python, active a opcao
+"Add Python to PATH".
+
+
+CONTAS DE DEMONSTRACAO
+----------------------
+Administrador ....... admin / admin123
+Secretaria .......... secretaria / sec123
+Professor ........... professor / prof123
+Estudante ........... estudante / est123
+
+Altere estas senhas antes de utilizar o sistema com dados reais.
+
+
+COPIA DE SEGURANCA
+------------------
+Toda a informacao esta no ficheiro:   muegest.sqlite3
+Encerre a aplicacao e copie este ficheiro para uma pen ou disco externo.
+
+
+MANUAL COMPLETO
+---------------
+Consulte o ficheiro LEIA-ME.md para a documentacao detalhada de todos
+os modulos, permissoes, documentos oficiais e notas tecnicas.
+
+==========================================================================
